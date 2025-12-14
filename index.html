@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Főoldal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="./szallashu-bubi-logo-original-300x70.png">
+</head>
+
+<body>
+    <header>
+        <div>
+            <nav >
+                <img src="./2069483.png" id="menuBtn" alt="Menü" role="button" tabindex="0" aria-expanded="false"
+                    style="cursor:pointer">
+                <ul id="panel">
+                    <li>1</li>
+                    <li>2</li>
+                    <li>3</li>
+                    <li>4</li>
+                    <li>5</li>
+                </ul>
+            </nav>
+            <img src="./szallashu-bubi-logo-original-300x70.png" alt="logo">
+        </div>
+    </header>
+    <footer>
+
+
+
+
+        <script>
+            const panel = document.getElementById('panel');
+            const btn = document.getElementById('menuBtn');
+
+
+            let x = -1;
+
+
+            panel.style.display = x === 1 ? 'block' : 'none';
+            btn.setAttribute('aria-expanded', x === 1);
+
+            btn.addEventListener('click', () => {
+                x *= -1;
+                panel.style.display = x === 1 ? 'block' : 'none';
+                btn.setAttribute('aria-expanded', x === 1);
+            });
+
+
+            btn.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    btn.click();
+                }
+            });
+        </script>
+
+    </footer>
+</body>
+
+</html>

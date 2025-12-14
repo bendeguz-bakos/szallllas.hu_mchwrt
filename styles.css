@@ -1,0 +1,51 @@
+header>div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+
+
+#panel {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    background: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 0.25rem 0;
+    border-radius: 4px;
+    list-style: none;
+    margin: 0;
+    min-width: 140px;
+    z-index: 1000;
+}
+
+#panel li {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+}
+
+#panel li:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+#menuBtn {
+    width: 40px;
+    height: auto;
+    cursor: pointer;
+}
+
+header>div>img:last-child {
+    height: 48px;
+    width: auto;
+}
+header
